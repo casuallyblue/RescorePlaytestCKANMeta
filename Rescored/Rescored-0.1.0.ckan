@@ -1,0 +1,28 @@
+{
+    "spec_version": "v1.20",
+    "identifier": "Rescored",
+    "name": "Rescored",
+    "abstract": "Rescored",
+    "author": "temporary",
+    "version": "1.0",
+    "ksp_version_max": "1.12",
+    "license": "restricted",
+    "tags": [
+        "music"
+    ],
+    "provides": [
+        "Rescored"
+    ],
+    "install": [
+        {
+            "find": "Rescored",
+            "install_to": "GameData"
+        }
+    ],
+    "download": "https://github.com/Halbann/Rescored-playtest/releases/download/0.1.0/Rescored-0.1.0.zip",
+    "download_size": 636240,
+    "download_hash": {
+        "sha256": "sha256:8fcb83cb3d6239bc5643762a9785a38f4ee549989560ba49e3a235a08bffc2a6"
+    },
+    "download_content_type": "application/zip"
+}
